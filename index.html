@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Pagamento - eBooks</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Loja de eBooks</h1>
+        <div class="products">
+            <div class="product">
+                <h2>eBook 1: Guia de Programação</h2>
+                <p>Aprenda os fundamentos da programação com este guia prático.</p>
+                <p><strong>Preço: R$ 29,90</strong></p>
+                <button onclick="checkout('price_ebook1')">Comprar Agora</button>
+            </div>
+            <div class="product">
+                <h2>eBook 2: Design Moderno</h2>
+                <p>Descubra as melhores práticas para criar interfaces incríveis.</p>
+                <p><strong>Preço: R$ 39,90</strong></p>
+                <button onclick="checkout('price_ebook2')">Comprar Agora</button>
+            </div>
+            <div class="product">
+                <h2>eBook 3: Marketing Digital</h2>
+                <p>Estratégias comprovadas para crescer sua presença online.</p>
+                <p><strong>Preço: R$ 49,90</strong></p>
+                <button onclick="checkout('price_ebook3')">Comprar Agora</button>
+            </div>
+        </div>
+    </div>
+    <script src="https://js.stripe.com/v3/"></script>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
